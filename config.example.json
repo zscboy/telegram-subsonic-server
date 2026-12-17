@@ -1,0 +1,12 @@
+{
+  "api_hash": "在这里填你自己的 api_hash，不要发给任何人",
+  "api_id": 0,
+  "auto_sync_on_empty": true,
+  "data_dir": "data",
+  "host": "127.0.0.1",
+  "max_streams": 4,
+  "port": 4533,
+  "proxy": "",
+  "subsonic_password": "在这里设一个至少12个字符的长密码，foo_navidrome里填同一个",
+  "subsonic_username": "chen"
+}

@@ -1,0 +1,4 @@
+aiohttp>=3.9,<4
+Telethon>=1.36,<2
+python-socks[asyncio]>=2.4,<3
+Pillow>=10,<13
